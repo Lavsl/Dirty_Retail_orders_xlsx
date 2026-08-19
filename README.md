@@ -26,7 +26,6 @@ The following data-cleaning activities are performed:
 # Tools Used
 
 * Microsoft Excel
-* Power BI
 * GitHub
 
 # Project Objective
